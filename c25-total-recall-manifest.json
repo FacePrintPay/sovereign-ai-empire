@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/sovereign-ai-empire",
+  "stack": [
+    ".json(4)",
+    ".yml(4)",
+    ".md(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "PaTHos-Kre8/ \u251c\u2500\u2500 pathos/ \u2502   \u251c\u2500\u2500 mercury.py \u2502   \u251c\u2500\u2500 venus.py \u2502   \u251c\u2500\u2500 ... \u251c\u2500\u2500 kre8/ \u2502   \u251c\u2500\u2500 kre8.py \u2502   \u251c\u2500\u2500 templates/ \u2502   \u2514\u2500\u2500 static/ \u251c\u2500\u2500 stargate/ \u2502   \u2514\u2500\u2500 stargate.py \u251c\u2500\u2500 server.py \u251c\u2500\u2500 Dockerfile \u251c\u2500\u2500 docker-compose.yml \u251c\u2500\u2500 requirements.txt \u251c\u2500\u2500 README.md \u251c\u2500\u2500 post_build.sh \u251c\u2500\u2500 .env.template \u2514\u2500\u2500 press_release.pdf",
+  "file_count": 17,
+  "gh_pages_url": "https://faceprintpay.github.io/sovereign-ai-empire/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/sovereign-ai-empire/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/sovereign-ai-empire/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/sovereign-ai-empire/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/sovereign-ai-empire/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/sovereign-ai-empire/README.md",
+    "recovered://sovereign-ai-empire/README.md",
+    "recovered://sovereign-ai-empire/vercel.json",
+    "recovered://sovereign-ai-empire/.aios/DEPENDENT_REPOS_MANIFEST.json",
+    "recovered://sovereign-ai-empire/.aios/blueprint.md",
+    "recovered://sovereign-ai-empire/.aios/manifest.json"
+  ],
+  "synced_at": "2026-12-21T21:25:37.285161"
+}
