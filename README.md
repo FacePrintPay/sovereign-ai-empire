@@ -1,7 +1,13 @@
 # sovereign-ai-empire
-PaTHos-Kre8/ ├── pathos/ │   ├── mercury.py │   ├── venus.py │   ├── ... ├── kre8/ │   ├── kre8.py │   ├── templates/ │   └── static/ ├── stargate/ │   └── stargate.py ├── server.py ├── Dockerfile ├── docker-compose.yml ├── requirements.txt ├── README.md ├── post_build.sh ├── .env.template └── press_release.pdf
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md
+sovereign-ai-empire — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 17 tracked modules with RPA + NLP build automation.
 
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
+
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
